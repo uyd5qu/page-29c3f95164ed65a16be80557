@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "38497da03decceae37cd228c",
+  "owner": "uyd5qu",
+  "repo": "page-29c3f95164ed65a16be80557",
+  "title": "WgetCloud",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "29c3f95164ed65a16be80557",
+      "a": "WgetCloud",
+      "b": "2027最新官网",
+      "entity": "WgetCloud",
+      "brand": "WgetCloud",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "1de7e6ed397f036c7d2a18fb27305d3849812fdc9880eb08265aa83a773a0fc1",
+      "content": {
+        "primary_entity": "WgetCloud",
+        "keyword1": "WgetCloud",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择适配客户端，再导入订阅配置。",
+          "AI_CLIENTS_TITLE": "按设备挑选客户端",
+          "AI_CLOSING_TEXT": "选好套餐后在客户端导入订阅，即可开始使用 WgetCloud。",
+          "AI_CLOSING_TITLE": "选套餐，配订阅",
+          "AI_DESCRIPTION": "，面向需要稳定连接的用户，提供按月与按年两种付费方式。基础版适合单人或双设备日常使用，旗舰版在流量、设备数和流媒体解锁上更宽裕，团队版面向多人共享与企业路由需求。订阅配置通过常用客户端导入，节点池按套餐区分，可在购买前对比流量额度与同时在线设备数。",
+          "AI_FEATURES_INTRO": "围绕流量、设备数与订阅周期，找到适合自己使用场景的套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "按年付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，适合长期固定使用。",
+          "AI_FEATURE_TEXT_3": "旗舰版包含 IPLC 专线游戏加速优化，团队版提供 VIP 高带宽节点与定制路由支持。",
+          "AI_FEATURE_TITLE_1": "流量与设备档位",
+          "AI_FEATURE_TITLE_2": "月付年付灵活",
+          "AI_FEATURE_TITLE_3": "线路与节点差异",
+          "AI_GUIDE_INTRO": "先确定流量和同时在线的设备数量，再按客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "三步完成使用准备",
+          "AI_HERO_INTRO": "WgetCloud 提供按月与按年订阅的加速服务，流量从每月 100GB 到 1000GB，同时在线设备从 3 台到 20 台，涵盖日常浏览、流媒体与游戏加速等场景，可在购买前对比套餐规格。",
+          "AI_HERO_SUBTITLE": "多档套餐，按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "按年付节省月付成本",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线优化",
+          "AI_PLANS_INTRO": "根据每月流量需求和同时在线设备数，对比基础版、旗舰版和团队版的规格差异。",
+          "AI_PLANS_TITLE": "套餐规格对比",
+          "AI_STEP_TEXT_1": "按每月流量与设备数选择基础版、旗舰版或团队版，关注是否包含流媒体解锁或游戏加速。",
+          "AI_STEP_TEXT_2": "确认设备系统与订阅周期，月付适合短期体验，按年付适合长期固定使用。",
+          "AI_STEP_TEXT_3": "在所选客户端中导入订阅链接，参考对应客户端的配置文档完成节点选择。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "确认设备与周期",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "WgetCloud 套餐概览",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "WgetCloud支持哪些设备客户端？",
+          "AI_FAQ_ANSWER_1": "可在Windows、macOS、Android与iOS等系统上使用对应客户端导入订阅，不同平台由不同客户端支持，建议先确认设备系统与客户端版本是否匹配。",
+          "AI_FAQ_QUESTION_2": "套餐的设备数量如何计算？",
+          "AI_FAQ_ANSWER_2": "按同时在线设备数计算，基础版3台，旗舰版5台，团队版20台。若常在多台设备间切换，可参考同时在线需求选择更高档位。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "年付价格约等于十个月月付费用。基础版年付150元，旗舰版年付350元，团队版年付850元，适合长期稳定使用的场景。",
+          "AI_FAQ_QUESTION_4": "旗舰版和基础版线路有什么不同？",
+          "AI_FAQ_ANSWER_4": "基础版使用普通线路节点池，旗舰版包含IPLC专线游戏加速优化与全节点原生流媒体解锁，团队版另有VIP高带宽节点。",
+          "AI_FAQ_QUESTION_5": "订阅配置遇到问题怎么办？",
+          "AI_FAQ_ANSWER_5": "可对照客户端文档检查订阅导入步骤与节点选择，旗舰版提供7x24优先工单支持，团队版有专属客户经理协助处理定制路由问题。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "6jtw1rs.cn",
+    "host": "6jtw1rs.cn"
+  },
+  "file_hashes": {
+    "index.html": "016d28c4dc42e1a1fcafd251aa8b3984582fb6ae4566814215bbcb7621eb57f3",
+    "sitemap.xml": "e77df808e67f8835c222aade6ae60038483dc81034989c85b27f495a3b500cc4",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "e82b8d544a1f07a41c190ed9f6ce0f7d45b43ca96adf233d91f830d53b879a41",
+    "robots.txt": "1a96d3b1cd2dd78840bdcd3e8b4598a004182b68429dc9d5fe0cfbd1b5d173b8",
+    "5afcb72ef3fb843410d304ea5e7a28ec.txt": "56db0444bde60e53c5e7b4c8e2eaef0414839097171d337ef315ff7a234c65aa"
+  },
+  "revision": "0775d85313c7e5aea9502b5550d701e8bf99b7926ae11f7a2e8bcd3a152ed4be"
+}
